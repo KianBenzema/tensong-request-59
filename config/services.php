@@ -36,7 +36,7 @@ return [
     ],
 
     'youtube' => [
-        'key' => env('AIzaSyCLo9UsJ1Fd3Y3W67I19VweRHG4fp7XPvE'),
+        'key' => env('YOUTUBE_API_KEY'),
     ],
 
     'google' => [
